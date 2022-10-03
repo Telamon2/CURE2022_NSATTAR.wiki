@@ -1,9 +1,6 @@
-
-
 GOALS AND AIMS:
 
-Explore a list of databases published before 2016 to check the continued availability of the resources
-
+EXPLORE A LIST OF DATABASES PUBLISHED BEFORE 2016 TO CHECK THE CONTINUED AVAILABILITY OF THE RESOURCES
 __________________________________________________________________________________________________________________________________________________
 
 METHOD:
