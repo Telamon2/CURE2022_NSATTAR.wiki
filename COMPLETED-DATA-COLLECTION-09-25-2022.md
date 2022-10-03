@@ -4,16 +4,20 @@ GOALS AND AIMS:
 
 Explore a list of databases published before 2016 to check the continued availability of the resources
 
+__________________________________________________________________________________________________________________________________________________
+
 METHOD:
 
 FOLLOWED PROTOCOL #3 (Data Update) v.2022
-
+____________________________________________________________________________________________________________________________________________________
 
 RESULTS AND NOTES:
 
 CATALOGUED ALL AVAILABLE DATABASES.
 
-TIMESTAMPED ALL UNAVAILABLE DATABASES.
+TIMESTAMPED LAST KNOWN ACCESS TO ALL UNAVAILABLE DATABASES.
+
+~
 
 11/31 LISTED DATABASES UNAVAILABLE:
 
