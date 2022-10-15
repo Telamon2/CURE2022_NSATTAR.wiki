@@ -9,7 +9,11 @@ Understand the evolution from 1995 to 2022 of databases creations and discontinu
 
 **Methods** : TO CONFIRM/DISPROVE THE HYPOTHESIS, THE TEAM SEPARATED THE THE PUBLICATIONS BY YEAR AND TALLIED THE NUMBER OF PUBLICATIONS
 
-**Potential visualizations**: FIG 1. IS A GRAPH THAT SHOWS THE RISE AND FALL OF THE NUMBER OF PUBLICATIONS WITHIN EACH YEAR CONFIRMING THE TEAMS HYPOTHESIS!
+**Potential visualizations**: FIG 1. IS A GRAPH THAT SHOWS THE RISE AND FALL OF THE NUMBER OF PUBLICATIONS WITHIN EACH YEAR CONFIRMING THE TEAMS HYPOTHESIS
+___________
+FIG 1:
+
+file:///C:/Users/nurud/Downloads/FIG%201.(1).png
 ____________________________________________________________________________________
 2. What is the evolution over time of the number of databases discontinued each year?
 
